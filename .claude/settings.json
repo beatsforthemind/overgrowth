@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -oE '\"—[^\"]{20,200}—\"' /Users/ericanderson/Workspaces/overgrowth/_expo/static/js/web/index-a1d132c58dfcec97d2a15ef14f2e26af.js)",
+      "Bash(grep -o '\"The [^\"]{0,100}\"' /Users/ericanderson/Workspaces/overgrowth/_expo/static/js/web/index-a1d132c58dfcec97d2a15ef14f2e26af.js)",
+      "Bash(grep -oE \"\\(Wound wire|Reinforced|Soaked cloth|Cloth bound|Filed the|Wrapped|bend the pin|Spliced\\)[^\\\\\"]{0,80}\" /Users/ericanderson/Workspaces/overgrowth/_expo/static/js/web/index-a1d132c58dfcec97d2a15ef14f2e26af.js)"
+    ]
+  }
+}

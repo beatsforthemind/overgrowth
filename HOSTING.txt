@@ -1,0 +1,39 @@
+OVERGROWTH — demo build
+========================
+
+This is a static web build. No Node, PHP, or database needed on the
+server. Just serve these files at any URL.
+
+Quick options
+-------------
+
+1. Drop everything into a folder served by Apache / nginx / Caddy /
+   Cloudflare Pages / GitHub Pages / Netlify / Vercel / S3+CloudFront.
+   Anything that serves static files works.
+
+2. Quick local test:
+     npx serve .
+   or
+     python -m http.server 8000
+
+3. Open index.html in a browser via the served URL. Direct file:// won't
+   work — browsers block module loading and audio for local files.
+
+Hosting notes
+-------------
+
+- Audio: the engine waits for the first click/keypress before starting
+  music (browser autoplay rules). Title screen handles this transparently.
+
+- Required MIME types: .mp3 must be served as audio/mpeg. Most servers do
+  this by default.
+
+- Subdirectory hosting (e.g. /games/overgrowth/): should work because all
+  asset paths are absolute (/audio/..., /_expo/...). If your friend wants
+  it in a subpath, the index.html and bundle reference / paths — they'd
+  need a rewrite or a custom build. Easiest is to host at root or its own
+  subdomain.
+
+- Save data lives in browser localStorage (per-domain). No server side.
+
+That's it. ~9 MB total, mostly the music.
